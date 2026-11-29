@@ -47,6 +47,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [models](https://github.com/reyamira/models) TUI for browsing AI models and coding agents
 - [Neuron](https://github.com/RAHUL-DevelopeRR/neuron-v2) Open-source AI coding agent with a full-screen terminal UI that reads, edits and tests code with permission prompts
 - [opencode](https://github.com/anomalyco/opencode) AI coding agent, built for the terminal
+- [paseo-tui](https://github.com/emielvangoor/paseo-tui) Keyboard-first terminal client for Paseo: run and steer Claude Code, Codex, Copilot, OpenCode and Oh My Pi agents across projects, git worktrees and machines
 - [qmax-code](https://github.com/Quality-Max/qmax-code) QA-focused AI terminal agent written in Go, with standalone repository workflows and optional QualityMax integration.
 - [Quorum](https://github.com/Detrol/quorum-cli) Multi-agent AI discussion system for structured debates between LLMs
 - [SpurCode](https://github.com/getspur/SpurCode) Rust TUI control tower that turns tasks into DAG plans and orchestrates a fleet of coding agents (Claude Code, Codex, Gemini, Kimi, OpenCode, ACP) in isolated git worktrees
