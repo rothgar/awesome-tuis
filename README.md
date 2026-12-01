@@ -110,6 +110,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [ls-horizons](https://github.com/litescript/ls-horizons) Terminal UI for visualizing NASA's Deep Space Network in real-time
 - [macmon](https://github.com/vladkens/macmon) Sudoless performance monitoring for Apple Silicon processors written in Rust
 - [metropolis](https://github.com/5c0/metropolis) A cyberpunk system monitor that turns kernel metrics into a living terminal skyline
+- [mtop](https://github.com/eladser/mtop) Monitor for local LLM servers (Ollama, llama.cpp, LM Studio, vLLM): loaded models, VRAM, live tok/s, why a model is slow and how much context fits on the GPU
 - [nerdlog](https://github.com/dimonomid/nerdlog) fast, remote-first, multi-host TUI log viewer
 - [nethogs](https://github.com/raboof/nethogs) 'net top' tool
 - [netscanner](https://github.com/Chleba/netscanner) Network scanner
