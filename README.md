@@ -196,6 +196,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [gitui](https://github.com/gitui-org/gitui) blazing fast terminal-ui for git written in rust
 - [gitv](https://github.com/jayanaxhf/gitv): A beautiful, feature-rich and performant terminal client for GitHub issues.
 - [gitwig](https://github.com/tareqmy/gitwig) - A mouse-drivable git TUI and multi-repo dashboard built in Rust.
+- [glab-tui](https://github.com/rcieri/glab-tui) TUI for GitLab and GitHub built on top of glab and gh to browse and manage issues, merge/pull requests, CI pipelines, runners, and releases
 - [grv](https://github.com/rgburke/grv) Terminal interface for viewing git repositories
 - [harlequin](https://github.com/tconbeer/harlequin) The SQL IDE for Your Terminal
 - [heretek](https://github.com/wcampbell0x2a/heretek) GDB TUI Dashboard
