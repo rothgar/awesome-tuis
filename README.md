@@ -14,6 +14,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 
 - [AI Agents](#ai-agents)
 - [Dashboards](#dashboards)
+- [cloud-data-status-mcp](https://www.mcpstamp.com/free-servers/cloud-data-status-mcp/) - Open MCP server that lets terminal AI agents check cloud and data service health.
 - [Development](#development)
 - [Docker/LXC/K8s](#dockerlxck8s)
 - [Editors](#editors)
