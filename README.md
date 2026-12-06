@@ -233,6 +233,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [sabiql](https://github.com/riii111/sabiql) Fast, driverless, Vim-first database TUI with safe editing and ER diagrams.
 - [scope](https://github.com/matheuswhite/scope-rs) Cross-platform serial-port & RTT monitor with colored timestamped I/O, hex/@tag input macros, search, session recording, auto-reconnect and Lua plugins
 - [serie](https://github.com/lusingander/serie) A rich git commit graph
+- [simpane](https://github.com/Garume/simpane) Shows the iOS Simulator in a Ghostty pane and passes your clicks, drags, scrolls and keys to it
 - [sls-dev-tools](https://github.com/aleios-cloud/sls-dev-tools) Dev Tools for the Serverless World
 - [snips.sh](https://github.com/robherley/snips.sh) ✂️ passwordless, anonymous SSH-powered pastebin with a human-friendly TUI and web UI
 - [sot](https://github.com/anistark/sot) A top like system observability tool written in python
