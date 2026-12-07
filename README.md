@@ -734,6 +734,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [timg](https://github.com/hzeller/timg) A terminal image viewer
 - [tizonia-openmax-il](https://github.com/tizonia/tizonia-openmax-il) Command-line cloud music player for Linux with support for Spotify, Google Play Music, YouTube, SoundCloud, Dirble, Plex servers and Chromecast devices
 - [tortuise](https://github.com/buildoak/tortuise) Gaussian Splatting 3D viewer in your terminal. 6 render modes, CPU-only via crossterm + rayon
+- [trill](https://github.com/junaydirfan/trill) A lean Spotify client that plays through Spotify's own player, with synced lyrics, an EQ and suggestions worked out locally
 - [Trophy](https://github.com/taigrr/trophy) A TUI 3D Model Viewer for OBJ and GLB files
 - [Tanko](https://github.com/Alexandro521/Tanko) A tool for reading and downloading manga from the terminal, with image rendering support
 - [upiano](https://github.com/eliasdorneles/upiano) A Piano in your terminal
@@ -876,6 +877,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [eilmeldung](https://github.com/christo-auer/eilmeldung) RSS reader, supporting many RSS providers, bulk-operations and configuration options.
 - [elinks](https://github.com/rkd77/elinks) ELinks (HTTP/FTP/..) brower with mujs javascript support.
 - [hackernews-TUI](https://github.com/aome510/hackernews-TUI) A Terminal UI to browse Hacker News
+- [hark](https://github.com/junaydirfan/hark) A light terminal podcast player for any public RSS feed, with its own audio engine, chapters, downloads and OPML import
 - [haxor-news](https://github.com/donnemartin/haxor-news) Browse Hacker News like a haxor: A Hacker News command line interface (CLI)
 - [Lagrange](https://gmi.skyjake.fi/lagrange) Lagrange is a cross-platform client for browsing Geminispace
 - [LYNX](https://lynx.invisible-island.net/) A text based Terminal browser
