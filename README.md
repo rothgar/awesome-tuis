@@ -250,6 +250,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [Twig](https://github.com/workdone0/twig) Terminal UI for interactively exploring JSON and YAML files.
 - [vctui](https://github.com/thebsdbox/vctui) Console interface for vCenter
 - [violet](https://github.com/braheezy/violet) Colorful TUI frontend to run Vagrant commands
+- [VulnParse-Pin](https://github.com/QT-Ashley/VulnParse-Pin) Offline-first vulnerability triage TUI and DuckDB workbench for multi-scanner SARIF, Nuclei, Nessus, Qualys, OpenVAS, and Nmap findings
 - [Wikit](https://github.com/BryanCE/wikit) TUI for managing Wiki.js instances
 - [y509](https://github.com/dyokto/y509) Inspect X.509 certificate chains, catching the missing intermediates that break curl but not browsers
 - [ygrep](https://github.com/yetidevworks/ygrep) A fast, local, indexed code search TUI powered by Tantivy full-text indexing, optimized for AI coding assistants
