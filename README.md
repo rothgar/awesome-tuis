@@ -50,6 +50,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [opencode](https://github.com/anomalyco/opencode) AI coding agent, built for the terminal
 - [qmax-code](https://github.com/Quality-Max/qmax-code) QA-focused AI terminal agent written in Go, with standalone repository workflows and optional QualityMax integration.
 - [Quorum](https://github.com/Detrol/quorum-cli) Multi-agent AI discussion system for structured debates between LLMs
+- [SiopeChat](https://github.com/TahsinCr/siopechat) Keyboard-first Textual TUI for ChatGPT, Gemini, Claude, and Grok web sessions with up to 10 split panes, local SQLite WAL history, and no API keys required.
 - [SpurCode](https://github.com/getspur/SpurCode) Rust TUI control tower that turns tasks into DAG plans and orchestrates a fleet of coding agents (Claude Code, Codex, Gemini, Kimi, OpenCode, ACP) in isolated git worktrees
 - [SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) Terminal-native AI agent runtime with parallel subagents, shareable daemon sessions, and any model from Claude to local Ollama
 - [tenere](https://github.com/pythops/tenere) A TUI for ChatGPT written in Rust.
