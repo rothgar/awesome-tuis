@@ -571,6 +571,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [tgt](https://github.com/FedericoBruzzone/tgt) A TUI for Telegram written in Rust
 - [toot](https://github.com/ihabunek/toot) Mastodon CLI & TUI
 - [toxic](https://github.com/JFreegman/toxic/) A Tox-based instant messaging and video chat client
+- [tuimessenger](https://github.com/whyyor/tuimessenger) WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app
 - [tuisky](https://github.com/sugyan/tuisky) TUI client for BlueSky
 - [tuix](https://github.com/pythops/tuix) TUI for managing screens
 - [tut](https://github.com/RasmusLindroth/tut) Mastodon TUI client
