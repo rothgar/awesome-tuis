@@ -32,6 +32,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [AgenC Core](https://github.com/tetsuo-ai/agenc-core) Open source AI coding agent with a terminal UI that works with any model provider
 - [agent-deck](https://github.com/asheshgoplani/agent-deck) Terminal dashboard for managing multiple AI coding agent sessions
 - [amux](https://github.com/andyrewlee/amux) Easily run parallel coding agents
+- [Astreus CLI](https://github.com/astreus-ai/astreus-cli) Interactive terminal chat for AI agents across OpenAI, Claude, Gemini and Ollama, with built-in file tools
 - [Brief](https://github.com/WilliamAGH/brief) Terminal-first OpenAI chat client with slash-command palette and local tool execution.
 - [Claude Code Bridge](https://github.com/SeemSeam/claude_codex_bridge) Real-time multi-AI collaboration between Claude, Codex and Gemini in terminal
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) Monitor Claude token usage
