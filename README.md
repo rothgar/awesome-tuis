@@ -400,10 +400,12 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [onx](https://github.com/jerkyworks/onx) Noughts & Crosses client-server game with your partner. Based on textual and python.
 - [pokete](https://github.com/lxgr-linux/pokete) A terminal based Pokemon like game
 - [Rebels in the sky](https://github.com/ricott1/rebels-in-the-sky) P2P terminal game about spacepirates playing basketball across the galaxy.
+- [SnakTUI](https://github.com/Mark44928/SnakTUI) Neon snake game in Python + Textual with daily challenges, ghost racing, achievements and leaderboards for Termux and Linux
 - [snake](https://github.com/wick3dr0se/snake) :video_game: A super minimal TUI snake game written in pure BASH v5.1+
 - [Square Tic Tac Toe](https://github.com/learnbyexample/TUI-apps/tree/main/SquareTicTacToe) Like Tic Tac Toe, but form a square with 4 corners instead of a line
 - [ssHattrick](https://github.com/ricott1/sshattrick) Play Hattrick in your terminal over SSH.
 - [sshtron](https://github.com/zachlatta/sshtron) multiplayer lightcycle game that runs through SSH
+- [Solvamath](https://github.com/Mark44928/Solvamath) Terminal math puzzle game in Python + Textual: equations, sequences, primes, operators and Make-24
 - [sssnake](https://github.com/AngelJumbo/sssnake) The classic snake game for the terminal that can play itself and be used like a screensaver.
 - [steam-tui](https://github.com/dmadisetti/steam-tui) Just a simple TUI client for steamcmd. Allows for the graphical launching, updating, and downloading of steam games through a simple terminal client.
 - [sudoku-rs](https://github.com/MitchelPaulin/sudoku-rs) Sudoku built with tui-rs
@@ -665,6 +667,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [vortix](https://github.com/Harry-kp/vortix) Terminal UI for WireGuard and OpenVPN with real-time telemetry, leak detection, and kill switch.
 - [wavemon](https://github.com/uoaerg/wavemon) A wireless device monitoring application
 - [wb](https://github.com/mmertgunduz/wb) A TUI vocabulary notebook app for Linux based devices.
+- [Weatui](https://github.com/Mark44928/Weatui) Friendly weather TUI in Python + Textual powered by Open-Meteo: saved cities, current conditions, hourly and 7-day forecast, no API key
 - [wego](https://github.com/schachmat/wego) Weather app
 - [WG Commander](https://github.com/andrianbdn/wg-cmd) A TUI for a simple WireGuard VPN setup: peer management, QR codes, setup wizard.
 - [wifitui](https://github.com/shazow/wifitui) Fast featureful friendly wifi terminal UI, supports NetworkManager and iwd over dbus.
