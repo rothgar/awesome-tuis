@@ -715,6 +715,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [NoctaVox](https://github.com/Jaxx497/NoctaVox) Local TUI music player
 - [ostui](https://git.sr.ht/~ser/ostui) CLI client for Subsonic-API servers like gonic and Navidrome
 - [pipe-viewer](https://github.com/trizen/pipe-viewer) A lightweight YouTube client for Linux, without requiring an API key.
+- [plex-tui](https://github.com/so1omon563/plex-tui) Keyboard-first TUI for browsing Plex movies and TV and launching playback in mpv on macOS and Linux.
 - [pyradio](https://github.com/coderholic/pyradio) TUI web radio player with thousands of stations from around the world
 - [RadioGoGo](https://github.com/matteo-pacini/RadioGoGo) Go-powered CLI to surf global radio waves via a sleek TUI.
 - [Relax-player](https://github.com/ebithril/relax-player) A lightweight, distraction-free alternative to web-based ambient players.
