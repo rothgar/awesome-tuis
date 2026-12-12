@@ -511,6 +511,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 <h3>Other</h3>
 
 - [Ashen](https://github.com/colinta/Ashen) An Elm inspired framework written in **Swift**
+- [bash-tui-toolkit](https://github.com/timo-reymann/bash-tui-toolkit) Prompts, checkboxes, lists and other components for **Bash** scripts, using plain bash builtins.
 - [blessed](https://github.com/chjj/blessed) A high-level terminal interface library for **Node.js**
   stateful TUI apps.
 - [dart_tui](https://github.com/codenameakshay/dart_tui) Elm-style terminal UI framework for **Dart**: components, forms, Lip Gloss-style styling.
