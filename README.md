@@ -605,6 +605,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [dupster](https://github.com/karimz1/dupster) The lazy way to find duplicates in your Terminal. Easily find duplicates, preview them and delete them.
 - [ec2-instance-selector](https://github.com/aws/amazon-ec2-instance-selector) A CLI tool and go library which recommends instance types based on resource criteria like vcpus and memory
 - [emu2](https://github.com/dmsc/emu2) A simple DOS emulator for the Linux text console, supporting basic DOS system calls and console I/O.
+- [FlashTerm](https://github.com/Aduneer/FlashTerm) Type-the-answer flashcards with Leitner spaced repetition, cloze deletion and plain-text decks
 - [flawz](https://github.com/orhun/flawz) A Terminal UI for browsing security vulnerabilities (CVEs)
 - [fnf](https://github.com/leo-arch/fnf) An interactive fuzzy finder for the terminal
 - [fzf](https://github.com/junegunn/fzf) A general-purpose command-line fuzzy finder
