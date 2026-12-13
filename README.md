@@ -36,6 +36,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [Claude Code Bridge](https://github.com/SeemSeam/claude_codex_bridge) Real-time multi-AI collaboration between Claude, Codex and Gemini in terminal
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) Monitor Claude token usage
 - [clausona](https://github.com/larcane97/clausona) Switch Claude Code and Codex accounts with conversation history kept across them, route runs by plan usage, and manage each account's skills, MCP servers and hooks
+- [CodeVibe](https://quantiya.ai/codevibe/?utm_source=github&utm_medium=community&utm_campaign=agy1_w1_awesome_pr) Local terminal orchestration shell and Free iOS/Android companion for Claude Code, Codex CLI, and Antigravity with isolated workspace snapshots and independent code review
 - [codex](https://github.com/openai/codex) Lightweight coding agent that runs in your terminal
 - [crush](https://github.com/charmbracelet/crush) The glamourous AI coding agent
 - [elia](https://github.com/darrenburns/elia) A terminal ChatGPT client build with Textual
