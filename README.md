@@ -269,6 +269,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [docker-dash](https://github.com/GustavoCaso/docker-dash) A full TUI managemnet tool for Docker
 - [dockly](https://github.com/lirantal/dockly) Immersive terminal interface for managing docker containers and services
 - [DockMate](https://github.com/shubh-io/dockmate) A lightweight TUI manager for Docker and Podman
+- [docksurf](https://github.com/praneeth-etta/docksurf) Live, event-driven Docker manager with real-time stats, Compose project controls, and safe prune
 - [dockup](https://github.com/paulo-amaral/dockup) One-command TUI to install, harden and maintain Docker, Podman, NVIDIA toolkit and Apple container
 - [dprs](https://github.com/durableprogramming/dprs) A TUI for managing Docker containers with real-time monitoring and log streaming
 - [dry](https://github.com/moncho/dry) A Docker manager for the terminal
