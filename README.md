@@ -50,6 +50,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [opencode](https://github.com/anomalyco/opencode) AI coding agent, built for the terminal
 - [qmax-code](https://github.com/Quality-Max/qmax-code) QA-focused AI terminal agent written in Go, with standalone repository workflows and optional QualityMax integration.
 - [Quorum](https://github.com/Detrol/quorum-cli) Multi-agent AI discussion system for structured debates between LLMs
+- [Ruvo](https://github.com/nri99/ruvo) Full-screen terminal coding agent (`asc`) that runs on local llama.cpp models, checks its own work after every edit and has ask, plan and auto permission modes
 - [SpurCode](https://github.com/getspur/SpurCode) Rust TUI control tower that turns tasks into DAG plans and orchestrates a fleet of coding agents (Claude Code, Codex, Gemini, Kimi, OpenCode, ACP) in isolated git worktrees
 - [SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) Terminal-native AI agent runtime with parallel subagents, shareable daemon sessions, and any model from Claude to local Ollama
 - [tenere](https://github.com/pythops/tenere) A TUI for ChatGPT written in Rust.
