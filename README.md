@@ -37,6 +37,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) Monitor Claude token usage
 - [clausona](https://github.com/larcane97/clausona) Switch Claude Code and Codex accounts with conversation history kept across them, route runs by plan usage, and manage each account's skills, MCP servers and hooks
 - [codex](https://github.com/openai/codex) Lightweight coding agent that runs in your terminal
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) Rust MCP server and terminal UI (`mini-mcpd --tui`) for monitoring and controlling local signed-in Chrome, desktop apps, persistent PTYs, and files across AI clients
 - [crush](https://github.com/charmbracelet/crush) The glamourous AI coding agent
 - [elia](https://github.com/darrenburns/elia) A terminal ChatGPT client build with Textual
 - [fast-resume](https://github.com/angristan/fast-resume) Index and fuzzy search coding agent sessions
