@@ -323,6 +323,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [PNANA](https://github.com/Cyxuan0311/PNANA) A modern terminal text editor built with FTXUI, inspired by Nano, Micro, and Sublime Text.
 - [slap](https://github.com/slap-editor/slap) Sublime-like terminal-based text editor
 - [thymus](https://github.com/blademd/thymus) An interactive browser & editor for network configuration files.
+- [tie](https://github.com/haris-rancevas/tie) A fast, mouse-friendly code editor for your terminal
 - [tilde](https://github.com/gphalkes/tilde) Intuitive text editor for the terminal
 - [treemd](https://github.com/Epistates/treemd) A markdown navigator with tree-based structural navigation
 - [turbo](https://github.com/magiblot/turbo) An experimental text editor for the terminal, based on Scintilla and Turbo Vision
