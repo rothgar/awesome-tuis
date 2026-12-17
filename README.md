@@ -662,6 +662,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [tui-shop](https://github.com/rainbow-sh/tui-shop) Something between a CLI and a GUI way of downloading TUIs/CLIs
 - [tweakcc](https://github.com/Piebald-AI/tweakcc) TUI to customize your Claude Code themes, thinking verbs, and more.
 - [typtea](https://github.com/ashish0kumar/typtea) Minimal terminal-based typing speed tester with support for dozens of programming languages.
+- [VMRelay](https://github.com/SimpleHelp-Ltd/vmrelay) Manage libvirt/KVM virtual machines on remote Linux hosts over SSH, with browser VNC consoles through noVNC
 - [vortix](https://github.com/Harry-kp/vortix) Terminal UI for WireGuard and OpenVPN with real-time telemetry, leak detection, and kill switch.
 - [wavemon](https://github.com/uoaerg/wavemon) A wireless device monitoring application
 - [wb](https://github.com/mmertgunduz/wb) A TUI vocabulary notebook app for Linux based devices.
