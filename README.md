@@ -71,6 +71,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [bashtop](https://github.com/aristocratos/bashtop) Resource manager written in bash
 - [below](https://github.com/facebookincubator/below) A time traveling resource monitor for modern Linux systems
 - [binsider](https://github.com/orhun/binsider) A TUI for analyzing Linux binaries.
+- [blip](https://github.com/picogeeks/blip) Internet speed test TUI & CLI with live trends, local history, themes, and privacy mode, built in Rust.
 - [bmon](https://github.com/Jafaral/bmon) A monitoring and debugging tool to capture networking related statistics and prepare them visually.
 - [bottom](https://github.com/ClementTsang/bottom) A customizable graphical process/system monitor for the terminal.
 - [bpytop](https://github.com/aristocratos/bpytop) A Python-based system monitor with lots of information.
