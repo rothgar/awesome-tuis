@@ -53,6 +53,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [SpurCode](https://github.com/getspur/SpurCode) Rust TUI control tower that turns tasks into DAG plans and orchestrates a fleet of coding agents (Claude Code, Codex, Gemini, Kimi, OpenCode, ACP) in isolated git worktrees
 - [SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) Terminal-native AI agent runtime with parallel subagents, shareable daemon sessions, and any model from Claude to local Ollama
 - [tenere](https://github.com/pythops/tenere) A TUI for ChatGPT written in Rust.
+- [tmux-canopy](https://github.com/jonmosco/tmux-canopy) A tmux sidebar with all your sessions, windows and panes in one searchable tree; optional agent mode shows which coding agent needs you and lets you reply from there
 - [Toad](https://github.com/batrachianai/toad) A unified interface for AI
 - [VT Code](https://github.com/vinhnx/vtcode) VT Code - Semantic Coding Agent
 
