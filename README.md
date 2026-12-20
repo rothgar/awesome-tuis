@@ -46,6 +46,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [llm-cost-dashboard](https://github.com/Mattbusel/llm-cost-dashboard) Prices every LLM API call from OpenAI, Anthropic and Claude Code logs, with a budget, a month-end forecast and cost spikes
 - [models](https://github.com/reyamira/models) TUI for browsing AI models and coding agents
 - [Neuron](https://github.com/RAHUL-DevelopeRR/neuron-v2) Open-source AI coding agent with a full-screen terminal UI that reads, edits and tests code with permission prompts
+- [OMK](https://github.com/dmae97/omk) Open-source TypeScript AI coding agent for the terminal that switches models mid-session, adds subagents when needed, and finishes a goal only when your own check passes
 - [opencode](https://github.com/anomalyco/opencode) AI coding agent, built for the terminal
 - [qmax-code](https://github.com/Quality-Max/qmax-code) QA-focused AI terminal agent written in Go, with standalone repository workflows and optional QualityMax integration.
 - [Quorum](https://github.com/Detrol/quorum-cli) Multi-agent AI discussion system for structured debates between LLMs
@@ -91,7 +92,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [fubar](https://github.com/irishmaestro/fubar) Formidable Unix Binary Arsenal & Repository. TUI built for gtfobins power users.
 - [gh-dash](https://github.com/dlvhdr/gh-dash) A rich terminal UI for GitHub PRs and Issues
 - [Glances](https://github.com/nicolargo/glances) Glances an Eye on your system. A top/htop alternative.
-- [Gloomberb](https://github.com/gloom-sh/gloomberb) Open-source finance terminal for portfolios, watchlists, charts, news, research, and broker connections.
+- [Gloom](https://github.com/gloom-sh/gloomberb) Open-source finance terminal for portfolios, watchlists, charts, news, research, and broker connections.
 - [Goaccess](https://github.com/allinurl/goaccess) GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in nix systems or through your browser.
 - [gobang](https://github.com/TaKO8Ki/gobang) A cross-platform TUI database management tool written in Rust
 - [gonzo](https://github.com/control-theory/gonzo) A powerful, real-time log analysis terminal UI inspired by k9s.
@@ -199,6 +200,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [harlequin](https://github.com/tconbeer/harlequin) The SQL IDE for Your Terminal
 - [heretek](https://github.com/wcampbell0x2a/heretek) GDB TUI Dashboard
 - [jqp](https://github.com/noahgorstein/jqp) A TUI playground to experiment with jq
+- [lazyaz](https://github.com/karlssonsimon/lazyaz) Keyboard-driven TUI for Azure: Blob Storage, Service Bus, Key Vault, and App Configuration
 - [lazygit](https://github.com/jesseduffield/lazygit) Simple terminal UI for git commands
 - [lazyjournal](https://github.com/Lifailon/lazyjournal) TUI for journalctl, file system logs, as well Docker and Podman containers for quick viewing and filtering
 - [lazymake](https://github.com/rshelekhov/lazymake) Modern TUI for Makefiles with interactive target selection, dependency visualization, and command safety analysis.
@@ -249,7 +251,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [vctui](https://github.com/thebsdbox/vctui) Console interface for vCenter
 - [violet](https://github.com/braheezy/violet) Colorful TUI frontend to run Vagrant commands
 - [Wikit](https://github.com/BryanCE/wikit) TUI for managing Wiki.js instances
-- [y509](https://github.com/kanywst/y509) Inspect X.509 certificate chains, catching the missing intermediates that break curl but not browsers
+- [y509](https://github.com/dyokto/y509) Inspect X.509 certificate chains, catching the missing intermediates that break curl but not browsers
 - [ygrep](https://github.com/yetidevworks/ygrep) A fast, local, indexed code search TUI powered by Tantivy full-text indexing, optimized for AI coding assistants
 - [zlodev](https://github.com/vandot/zlodev) Local dev HTTPS front door: `*.lo` domains with real certs, multi-app routing, and a TUI to inspect, intercept and replay traffic
 
@@ -808,6 +810,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [presenterm](https://github.com/mfontanini/presenterm) A markdown terminal slideshow tool
 - [procmux](https://github.com/napisani/procmux) a TUI for running multiple commands in parallel in easily switchable terminals
 - [productivity-timer](https://github.com/h-sifat/productivity-timer) A command line time tracker application with a sleek TUI.
+- [rote](https://github.com/zhh2001/rote) A cron that remembers what it did — run history, captured output, and a live dashboard.
 - [sc-im](https://github.com/andmarti1424/sc-im) An ncurses spreadsheet program for terminal. Reignited version of sc
 - [SheetsUI](https://github.com/zaphar/sheetsui) A console based spreadsheet application
 - [slides](https://github.com/maaslalani/slides) A terminal based presentation tool, supporting markdown syntax.
