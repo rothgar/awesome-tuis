@@ -542,7 +542,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [Devzat](https://github.com/quackduck/devzat) Chat over SSH, written in Golang with self-hosting ability.
 - [dexchat](https://github.com/dexchat/dex) A modern TUI IRC client for your terminal.
 - [discordo](https://github.com/ayn2op/discordo) A lightweight, secure, and feature-rich Discord terminal client
-- [endcord](https://github.com/sparklost/endcord) Feature rich Discord TUI client.
+- [Donacord](https://github.com/donacord/donacord) Highly feature rich Discord, Fluxer and Spacebar TUI client and bot framework with extension API
 - [gomuks](https://github.com/gomuks/gomuks) Matrix client
 - [gurk-rs](https://github.com/boxdot/gurk-rs) Signal Messenger client for terminal
 - [iamb](https://iamb.chat) A Matrix client for Vim addicts written in Rust
