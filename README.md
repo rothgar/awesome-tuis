@@ -341,6 +341,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [elio](https://github.com/elio-fm/elio) Snappy, batteries-included terminal file manager.
 - [far2l](https://github.com/elfmz/far2l) Linux port of Far v2 file manager
 - [FileView](https://github.com/Hiro-Chiba/fileview) A terminal file browser with image previews, Git status, search, and an MCP server.
+- [fist](https://github.com/Squirreljetpack/fist) File manager with extensive capabilities, efficient navigation and a focused design. Views for different things like directory lists, history, and remote filesystems, rich previews, contextual menu, composable & configurable philosophy, and more.
 - [fml](https://github.com/wick3dr0se/fml) :file_folder: A stupid simple, fast file manager written in BASH v4.2+.
 - [fyzenor](https://github.com/Bimbok/fyzenor) A modern, blazing-fast terminal file manager built in C++ with live previews, async workflows, and a polished three-column interface.
 - [goful](https://github.com/anmitsu/goful) a powerful TUI file manager written in Go.
