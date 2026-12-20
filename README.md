@@ -775,6 +775,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [helm](https://github.com/0xjuanma/helm) A minimalistic & customizable pomodoro-like timer for your terminal
 - [hledger-ui](https://github.com/hledgerorg/hledger) A fast TUI for browsing double entry bookkeeping data
 - [hnjobs](https://github.com/mwinters0/hnjobs) Find your next job on Who's Hiring
+- [homie](https://github.com/kaliv0/homie) Terminal-based Clipboard Manager in Go
 - [HydroFetch](https://github.com/Henriquehnnm/hydrofetch) A fast, beautiful, and lightweight system information tool written exclusively for the Fish shell.
 - [HydroToDo](https://github.com/Henriquehnnm/hydrotodo) A simple and beautiful TUI to-do list
 - [hygg](https://github.com/kruseio/hygg) 📚 Simplifying the way you read. Minimalistic Vim-like TUI document reader.
