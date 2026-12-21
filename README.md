@@ -48,6 +48,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [Neuron](https://github.com/RAHUL-DevelopeRR/neuron-v2) Open-source AI coding agent with a full-screen terminal UI that reads, edits and tests code with permission prompts
 - [OMK](https://github.com/dmae97/omk) Open-source TypeScript AI coding agent for the terminal that switches models mid-session, adds subagents when needed, and finishes a goal only when your own check passes
 - [opencode](https://github.com/anomalyco/opencode) AI coding agent, built for the terminal
+- [prloom](https://github.com/LWWZH/prloom) Rust TUI that tracks your open GitHub PRs and dispatches your own AI coding agent (OpenCode, Claude Code, Codex, or Copilot CLI) in isolated worktrees to fix conflicts, failing CI, and review feedback — with round budgets and settlement gates so it never spams your branches
 - [qmax-code](https://github.com/Quality-Max/qmax-code) QA-focused AI terminal agent written in Go, with standalone repository workflows and optional QualityMax integration.
 - [Quorum](https://github.com/Detrol/quorum-cli) Multi-agent AI discussion system for structured debates between LLMs
 - [SpurCode](https://github.com/getspur/SpurCode) Rust TUI control tower that turns tasks into DAG plans and orchestrates a fleet of coding agents (Claude Code, Codex, Gemini, Kimi, OpenCode, ACP) in isolated git worktrees
