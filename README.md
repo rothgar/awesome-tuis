@@ -175,7 +175,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [csope](https://github.com/agvxov/csope) C source code browser based on cscope
 - [dbee](https://github.com/murat-cileli/dbee) Fast & Minimalistic Database Browser
 - [dblab](https://github.com/danvergara/dblab) The database client every command line junkie deserves
-- [dbterm](https://github.com/shreyam1008/dbterm) Terminal database workbench for PostgreSQL, MySQL, SQLite, Turso, and Cloudflare D1
+- [dbterm](https://github.com/shreyam1008/dbterm) Terminal SQL client for PostgreSQL, MySQL/MariaDB, SQLite, Turso and Cloudflare D1 with row comparisons and scheduled backups
 - [ddqa](https://github.com/DataDog/ddqa) Jira TUI to help with software releases
 - [ddv](https://github.com/lusingander/ddv) Terminal DynamoDB viewer
 - [delta](https://github.com/dandavison/delta) A syntax-highlighting pager for git, diff, and grep output
