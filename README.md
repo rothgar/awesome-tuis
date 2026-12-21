@@ -249,6 +249,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [turbostream](https://github.com/turboline-ai/turbostream) Tool to extract key signals from high-velocity streaming data using AI Agents
 - [Twig](https://github.com/workdone0/twig) Terminal UI for interactively exploring JSON and YAML files.
 - [vctui](https://github.com/thebsdbox/vctui) Console interface for vCenter
+- [veloql](https://github.com/veloql/veloql) A GraphQL client with an embedded Neovim editor, a schema Composer, and a CLI for scripts and agents
 - [violet](https://github.com/braheezy/violet) Colorful TUI frontend to run Vagrant commands
 - [Wikit](https://github.com/BryanCE/wikit) TUI for managing Wiki.js instances
 - [y509](https://github.com/dyokto/y509) Inspect X.509 certificate chains, catching the missing intermediates that break curl but not browsers
