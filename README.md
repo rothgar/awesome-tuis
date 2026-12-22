@@ -33,6 +33,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [agent-deck](https://github.com/asheshgoplani/agent-deck) Terminal dashboard for managing multiple AI coding agent sessions
 - [amux](https://github.com/andyrewlee/amux) Easily run parallel coding agents
 - [Brief](https://github.com/WilliamAGH/brief) Terminal-first OpenAI chat client with slash-command palette and local tool execution.
+- [ccdeck tui](https://github.com/BarganConstantin/ccdeck) Interactive terminal dashboard for Claude Code and Codex accounts, usage limits, sessions waiting for human input, and live machine statistics, with account switching over SSH
 - [Claude Code Bridge](https://github.com/SeemSeam/claude_codex_bridge) Real-time multi-AI collaboration between Claude, Codex and Gemini in terminal
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) Monitor Claude token usage
 - [clausona](https://github.com/larcane97/clausona) Switch Claude Code and Codex accounts with conversation history kept across them, route runs by plan usage, and manage each account's skills, MCP servers and hooks
