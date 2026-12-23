@@ -39,6 +39,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [codex](https://github.com/openai/codex) Lightweight coding agent that runs in your terminal
 - [crush](https://github.com/charmbracelet/crush) The glamourous AI coding agent
 - [elia](https://github.com/darrenburns/elia) A terminal ChatGPT client build with Textual
+- [Empryo](https://github.com/proxysoul/Empryo) Coding agent with a live code map, edits by symbol, tabs for several agents and a phone app that follows along
 - [fast-resume](https://github.com/angristan/fast-resume) Index and fuzzy search coding agent sessions
 - [hcom](https://github.com/aannoo/hcom) CLI and TUI for real-time messaging, observation, and orchestration between AI coding agents (Claude Code, Antigravity, Codex, OpenCode, Kilo, Cursor) across terminals
 - [Keen Code](https://github.com/mochow13/keen-code) A context-aware terminal AI coding agent written in Go with multiple providers, MCPs, subagents, Agent Skills, controllable tool output retention, and hashline edits
