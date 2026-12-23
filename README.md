@@ -658,6 +658,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [tray-tui](https://github.com/Levizor/tray-tui) System tray in your terminal
 - [try-rs](https://github.com/tassiovirginio/try-rs/) A lightning-fast TUI to manage temporary projects. Create, explore, and clone repositories instantly without cluttering your system.
 - [tttui](https://github.com/reidoboss/tttui) A Monkeytype-inspired typing test that runs entirely in your terminal
+- [ttymap](https://github.com/Kohei-Wada/ttymap) World map with 3D terrain and buildings, flight and Lua plugins
 - [ttyper](https://github.com/max-niederman/ttyper) Terminal-based typing test
 - [tui-shop](https://github.com/rainbow-sh/tui-shop) Something between a CLI and a GUI way of downloading TUIs/CLIs
 - [tweakcc](https://github.com/Piebald-AI/tweakcc) TUI to customize your Claude Code themes, thinking verbs, and more.
