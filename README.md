@@ -189,6 +189,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [Froggit](https://github.com/thewizardshell/froggit) Minimalist Git TUI with GitHub CLI integration
 - [fx](https://github.com/antonmedv/fx) Terminal JSON viewer & processor
 - [ggc](https://github.com/bmf-san/ggc) A terminal-based Git CLI tool written in Go
+- [gh-actions-manager](https://github.com/dsoftwareinc/gh-actions-manager) Debug GitHub Actions failures: opens a failed run on its first error, approves deployments, downloads artifacts and updates outdated actions
 - [gh-enhance](https://github.com/dlvhdr/gh-enhance) A blazingly fast terminal UI for GitHub Actions
 - [git-crecord](https://github.com/andrewshadura/git-crecord) interactive selective commit tool
 - [git-scope](https://github.com/Bharath-code/git-scope) Terminal UI dashboard for inspecting multiple local Git repositories.
