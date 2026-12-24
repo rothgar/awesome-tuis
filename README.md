@@ -55,6 +55,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [tenere](https://github.com/pythops/tenere) A TUI for ChatGPT written in Rust.
 - [Toad](https://github.com/batrachianai/toad) A unified interface for AI
 - [VT Code](https://github.com/vinhnx/vtcode) VT Code - Semantic Coding Agent
+- [Wisp Agents](https://github.com/WispAgents/wisp) Run Claude Code, Codex, Cursor, OpenCode and other coding agents as parallel background tasks, each in its own git worktree
 
 ---
 
