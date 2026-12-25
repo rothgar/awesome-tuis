@@ -206,6 +206,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [lazymake](https://github.com/rshelekhov/lazymake) Modern TUI for Makefiles with interactive target selection, dependency visualization, and command safety analysis.
 - [lazysql](https://github.com/jorgerojas26/lazysql) A cross-platform TUI database management tool written in Go.
 - [lean-tui](https://codeberg.org/wvhulle/lean-tui) Interactive visualization of proofs and programs written in the Lean4 proof-assistant
+- [llmrace](https://github.com/dfbustosus/llmrace) Live terminal UI for benchmarking local and cloud LLMs head-to-head on TTFT, throughput, task accuracy, SLOs, and Welch t-test significance
 - [LogLens](https://github.com/Caelrith/loglens-core) A structured log viewer and query engine for the terminal.
 - [logradar](https://github.com/nanook72/logradar) A fast Rust TUI for interactive log filtering and highlighting.
 - [logshark](https://github.com/ugosan/logshark) A debugger CLI for JSON logs written in Go
