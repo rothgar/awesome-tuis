@@ -10,6 +10,8 @@ I made a video of my favorite TUIs from this list (one from each section). Click
 
 There's a lot of cool projects here that I have no association with. Run them at your own risk. If you have a cool tool you'd like to share please [open a PR](https://github.com/rothgar/awesome-tuis/pulls).
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-tuis/) and filter them by language or last update.
+
 ## Table of Contents
 
 - [AI Agents](#ai-agents)
