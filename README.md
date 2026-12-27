@@ -294,7 +294,8 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [sen](https://github.com/TomasTomecek/sen) Terminal User Interface for docker engine
 - [SwarmCLI](https://github.com/Eldara-Tech/swarmcli) Swarm Management at the speed of thought — with real-time log streaming, instant shell access to containers, seamless port forwarding, and on-demand secret reveal capabilities, giving you full control over your Docker Swarm without breaking your flow.
 - [talos-pilot](https://github.com/handfish/talos-pilot) TUI for Talos Linux providing real-time node monitoring, log streaming, and various diagnostics
-
+- [whaletop](https://github.com/Ferhatmedtahar/whaletop) A pixel cargo ship that watches your Docker and Podman containers, with views for networks, volumes, images and crash history
+ 
 ---
 
 </details>
