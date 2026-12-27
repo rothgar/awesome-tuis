@@ -694,6 +694,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [favicon-editor](https://github.com/xyproto/favicon-editor) Spartan grayscale favicon editor
 - [gadacz](https://github.com/rareitems/gadacz) Audiobook player
 - [GopherTube](https://github.com/krishnassh/gophertube) A terminal-based YouTube client that scrapes YouTube search results and uses mpv for video playback
+- [Goovie](https://github.com/G00VIE/Goovie) Pure Go TUI for searching and streaming movies, TV shows, anime, and K-Drama directly into mpv.
 - [Gorae](https://github.com/Han8931/gorae) TUI librarian for PDFs and EPUBs with Vim-style navigation.
 - [goweeb](https://github.com/EliasLd/goweeb) Download manga as pdf or cbz from multiple providers in multiple languages with a fast TUI and container support.
 - [image-sorter](https://github.com/jgalat/image-sorter) Terminal user interface for sorting images using key bindings written in Rust
