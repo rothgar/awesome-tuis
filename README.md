@@ -688,6 +688,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [chafa](https://hpjansson.org/chafa/) A powerful utility that converts image data, including animated GIFs, into graphics formats or ANSI/Unicode character art suitable for display in a terminal.
 - [cmdpxl](https://github.com/knosmos/cmdpxl) Totally practical command-line image editor
 - [cmus](https://cmus.github.io/) A small, fast and powerful console music player for Unix-like operating systems.
+- [colophon](https://github.com/aliefe04/colophon) A terminal ebook reader with a local memory for bookmarks, highlights, and notes.
 - [ctune](https://github.com/An7ar35/ctune) ncurses based internet radio player for Linux.
 - [draw](https://github.com/maaslalani/draw) A simple drawing tool in the terminal.
 - [fancy-cat](https://github.com/freref/fancy-cat) A Lightweight terminal-based PDF reader with Vim keybindings
