@@ -54,6 +54,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) Terminal-native AI agent runtime with parallel subagents, shareable daemon sessions, and any model from Claude to local Ollama
 - [tenere](https://github.com/pythops/tenere) A TUI for ChatGPT written in Rust.
 - [Toad](https://github.com/batrachianai/toad) A unified interface for AI
+- [usage](https://github.com/aqua5230/usage) Live view of Claude Code, Codex, Antigravity, Grok CLI and Muse Code limits with reset countdowns, token counts and cost
 - [VT Code](https://github.com/vinhnx/vtcode) VT Code - Semantic Coding Agent
 
 ---
