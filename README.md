@@ -31,6 +31,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 
 - [AgenC Core](https://github.com/tetsuo-ai/agenc-core) Open source AI coding agent with a terminal UI that works with any model provider
 - [agent-deck](https://github.com/asheshgoplani/agent-deck) Terminal dashboard for managing multiple AI coding agent sessions
+- [Alter Zero](https://github.com/linuztx/alter-zero) RAM and CPU efficient terminal agent harness for coding, cybersecurity, and automation
 - [amux](https://github.com/andyrewlee/amux) Easily run parallel coding agents
 - [Brief](https://github.com/WilliamAGH/brief) Terminal-first OpenAI chat client with slash-command palette and local tool execution.
 - [Claude Code Bridge](https://github.com/SeemSeam/claude_codex_bridge) Real-time multi-AI collaboration between Claude, Codex and Gemini in terminal
