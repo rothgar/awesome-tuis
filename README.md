@@ -162,6 +162,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [act3](https://github.com/dhth/act3) Glance at the last 3 runs of your Github Actions
 - [amtui](https://github.com/pehlicd/amtui/) Alertmanager TUI - Your Terminal Companion for Alertmanager
 - [ATAC](https://github.com/Julien-cpsn/ATAC) A feature-full TUI API client made in Rust. ATAC is free, open-source, offline and account-less.
+- [agyd](https://github.com/keithxc/agyd) Zero-dependency Python Neovim-styled terminal TUI & CLI controller for Antigravity Desktop over SSH with SGR 1006 mouse and OSC 52 clipboard
 - [austin-tui](https://github.com/P403n1x87/austin-tui) The top-like text-based user interface for Austin
 - [blinkenlights](https://github.com/jart/blink) TUI that may be used for debugging x86_64-linux or i8086 programs across platforms
 - [brows](https://github.com/rubysolo/brows) CLI GitHub release browser
