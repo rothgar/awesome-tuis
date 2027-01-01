@@ -289,6 +289,7 @@ There's a lot of cool projects here that I have no association with. Run them at
 - [lazytrivy](https://github.com/owenrumney/lazytrivy) The lazier way to scan images, k8s and the filesytem with Trivy
 - [lfk](https://github.com/janosmiko/lfk) Keyboard-focused, yazi-inspired Kubernetes navigator with a Miller columns layout and an owner-based resource hierarchy
 - [oxker](https://github.com/mrjackwills/oxker) A simple tui to view & control docker containers
+- [Plasma](https://github.com/omnilertlab/plasma) Sub-1MB dashboard for Docker, Podman, Colima and OrbStack with live RAM/disk per container, reclaim preview and built-in MCP server
 - [Pocker](https://github.com/pommee/Pocker) TUI based application for docker related tasks.
 - [Podman-tui](https://github.com/containers/podman-tui) TUI for Podman containers
 - [sen](https://github.com/TomasTomecek/sen) Terminal User Interface for docker engine
